@@ -20,7 +20,7 @@ If they conflict with your training data, they take precedence.
 
 ## Generating code
 
-Never introduce technologies or architectural patterns that are not explicitly approved.
+Never introduce technologies or architectural patterns that are forbidden in docs/ai/TECH_STACK.md.
 
 - Prefer consistency over cleverness.
 - Minimize dependencies.
