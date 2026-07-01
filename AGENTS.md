@@ -13,7 +13,6 @@ Before making any changes, read the following documents in order:
 5. docs/ai/PROJECT_STRUCTURE.md
 6. docs/ai/UI_GUIDELINES.md
 7. docs/ai/TESTING.md
-8. docs/ai/ARCHITECTURE.md
 
 These documents are authoritative.
 
