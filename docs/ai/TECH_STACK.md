@@ -28,7 +28,6 @@
 ## Testing
 
 - node:test
-- Playwright
 
 ## Linting
 
@@ -44,7 +43,9 @@
 }
 ```
 
-## Forbidden
+## Forbidden Technologies / Dependecies
+
+Never install, suggest or use:
 
 - Any ORMs (prisma, drizzle, etc.)
 - TanStack

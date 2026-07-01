@@ -3,7 +3,6 @@
 ## General
 
 - Prefer composition over inheritance.
-- Prefer functions over classes.
 - Avoid premature abstraction.
 - Remove dead code.
 - Keep files focused.
@@ -17,7 +16,7 @@
 ## Functions
 
 - Small and deterministic.
-- Avoid side effects.
+- Avoid side effects when possible.
 
 ## Imports
 
@@ -36,7 +35,6 @@
 ## Comments
 
 Only explain "why".
-
 Never explain "what".
 
 ## Naming
