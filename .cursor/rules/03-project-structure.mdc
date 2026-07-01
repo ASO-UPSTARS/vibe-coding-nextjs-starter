@@ -1,0 +1,8 @@
+---
+description: Project structure
+alwaysApply: true
+---
+
+Organize all generated code according to docs/ai/PROJECT_STRUCTURE.md.
+
+Never invent a new folder layout.

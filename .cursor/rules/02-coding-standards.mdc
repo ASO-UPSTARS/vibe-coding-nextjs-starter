@@ -1,0 +1,10 @@
+---
+description: Coding standards
+alwaysApply: true
+---
+
+Follow docs/ai/CODING_STANDARDS.md.
+
+Keep implementations simple.
+
+Prefer readability over abstraction.

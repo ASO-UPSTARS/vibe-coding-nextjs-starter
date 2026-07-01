@@ -1,0 +1,8 @@
+---
+description: Technology policy
+alwaysApply: true
+---
+
+Technology decisions are defined in docs/ai/TECH_STACK.md.
+
+Never recommend forbidden technologies.

@@ -1,0 +1,13 @@
+---
+description: Project rules
+alwaysApply: true
+---
+
+Before answering any request:
+
+1. Read AGENTS.md.
+2. Follow every referenced document.
+
+Never assume technologies.
+
+Always use the approved stack.
